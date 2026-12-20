@@ -1,4 +1,4 @@
-# ⚽ Football Tipster — Backend
+# ⚽ Football Tipster — Backend.
 
 > Python ETL pipeline that fetches live football data, generates rule-based predictions, validates outcomes, and writes everything to a Supabase PostgreSQL database. Runs automatically every day via GitHub Actions.
 
